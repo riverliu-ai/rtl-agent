@@ -1,0 +1,61 @@
+{
+  "calls": 453,
+  "rollback": 1,
+  "initial_compile": 144,
+  "initial_simulation": 86,
+  "initial_strict_sim": 85,
+  "initial_synthesis": 85,
+  "one_compile": 147,
+  "one_simulation": 88,
+  "one_strict_sim": 87,
+  "one_synthesis": 87,
+  "two_compile": 147,
+  "two_simulation": 89,
+  "two_strict_sim": 89,
+  "two_synthesis": 88,
+  "three_compile": 147,
+  "three_simulation": 89,
+  "three_strict_sim": 89,
+  "three_synthesis": 89,
+  "four_compile": 147,
+  "four_simulation": 91,
+  "four_strict_sim": 90,
+  "four_synthesis": 90,
+  "last_compile": 146,
+  "last_simulation": 92,
+  "last_strict_sim": 92,
+  "last_synthesis": 92,
+  "final_compile": 147,
+  "final_simulation": 92,
+  "final_strict_sim": 92,
+  "final_synthesis": 92,
+  "tasks": 156,
+  "early_stop": 11,
+  "gains": [
+    "circuit7",
+    "bugs_addsubz",
+    "truthtable1",
+    "dff8",
+    "dualedge",
+    "edgedetect",
+    "ece241_2013_q12"
+  ],
+  "losses": [
+    "m2014_q4a"
+  ],
+  "versions": {
+    "gpt-4o-mini-2024-07-18": 453
+  },
+  "prompt_tokens": 464717,
+  "cached_tokens": 175616,
+  "completion_tokens": 143326,
+  "estimate_usd": 0.142532,
+  "new_calls": 168,
+  "delta_usd": 0.076878,
+  "gains_vs_2": [
+    "circuit7",
+    "truthtable1",
+    "dff8"
+  ],
+  "losses_vs_2": []
+}

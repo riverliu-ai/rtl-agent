@@ -1,0 +1,38 @@
+{
+  "calls": 285,
+  "rollback": 1,
+  "initial_compile": 144,
+  "initial_simulation": 86,
+  "initial_strict_sim": 85,
+  "initial_synthesis": 85,
+  "one_compile": 147,
+  "one_simulation": 88,
+  "one_strict_sim": 87,
+  "one_synthesis": 87,
+  "last_compile": 146,
+  "last_simulation": 89,
+  "last_strict_sim": 89,
+  "last_synthesis": 88,
+  "final_compile": 147,
+  "final_simulation": 89,
+  "final_strict_sim": 89,
+  "final_synthesis": 88,
+  "tasks": 156,
+  "early_stop": 11,
+  "gains": [
+    "bugs_addsubz",
+    "dualedge",
+    "edgedetect",
+    "ece241_2013_q12"
+  ],
+  "losses": [
+    "m2014_q4a"
+  ],
+  "versions": {
+    "gpt-4o-mini-2024-07-18": 285
+  },
+  "prompt_tokens": 142911,
+  "cached_tokens": 12672,
+  "completion_tokens": 75279,
+  "estimate_usd": 0.065654
+}
